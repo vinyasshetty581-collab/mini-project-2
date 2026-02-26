@@ -1,0 +1,12 @@
+<html>
+<head>
+<c1><b><center>Introduction</center></b></h1>
+</head>
+<body>
+<c2>
+hey am vinyas currently studying
+DCS in SNM Polytechnic
+i aim is to become a software developer
+</c2>
+</body>
+</html>
